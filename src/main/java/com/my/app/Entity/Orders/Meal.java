@@ -1,4 +1,4 @@
-package com.my.app.Entity;
+package com.my.app.Entity.Orders;
 
 import java.util.List;
 

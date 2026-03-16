@@ -1,13 +1,20 @@
-package com.my.app.Entity;
+package com.my.app.Entity.Orders;
+
+import com.my.app.Entity.Interfaces.PaymentStrategy;
 
 import java.util.List;
 
 public class Order {
     private int orderId;
     private List<Meal> meals;
-    private String Address;
+    private String address;
     private double amount;
     private PaymentStrategy paymentStrategy;
+
+    public Order(String address, PaymentStrategy paymentStrategy){
+        this.address = address;
+        this.paymentStrategy = paymentStrategy;
+    }
 
     public int getOrderId() {
         return orderId;
@@ -26,11 +33,11 @@ public class Order {
     }
 
     public String getAddress() {
-        return Address;
+        return address;
     }
 
     public void setAddress(String address) {
-        Address = address;
+        this.address = address;
     }
 
     public double getAmount() {
