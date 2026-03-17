@@ -1,6 +1,6 @@
-package com.my.app.Entity.PaymentStrategies;
+package com.my.app.Model.PaymentStrategies;
 
-import com.my.app.Entity.Interfaces.PaymentStrategy;
+import com.my.app.Model.Interfaces.PaymentStrategy;
 
 public class DebitCardPayment implements PaymentStrategy {
     @Override
